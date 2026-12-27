@@ -29,18 +29,18 @@ wallet = 50
 coffee_price = 6
 sandwich_price = 9
 
-money_left = wallet - coffee_price - sandwich_price
-print(money_left)
+wallet = wallet - coffee_price - sandwich_price
+print("left:", wallet)
 
 # using //
 
-more_coffees = money_left // coffee_price
-print(more_coffees)
+money_after_coffees = wallet // coffee_price
+print("left after coffees:", money_after_coffees)
 
 # using %
 
 more_coffees = money_left % coffee_price
-print(more_coffees) # no money left :d
+print("left after coffees:", money_after_coffees) #left 0,5
 
 
 
@@ -88,7 +88,7 @@ first_twokm = 3
 km_cost = 1.5
 after_twokm = first_twokm // 2 + 1.5
 total = after_twokm * distance
-print("Your fare is:" , total)
+# print("Your fare is:" , total)
 
 # semple 2
 # was hard one for me cos i dont know math well :d i worked with AI but only based on asking questions not just giving answers.
@@ -118,7 +118,7 @@ else:
 
 
 weather = str(input("is it raining? Enter 'yes' or 'no'"))
-if weather == "Yes":
+if weather == "yes":
     print("you should have an umbrella. ")
 else:
     print("you shouldn't have an umbrella. ")
