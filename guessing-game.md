@@ -53,6 +53,8 @@ break stops the game;
 
 5.
 i changed it on two places.
+typing banana gives me friendly answer and code works anyway i dont have error. because i have valueerorr that handles the problem in case of string.
+
 
 
 
