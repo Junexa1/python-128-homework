@@ -17,7 +17,7 @@ print("10 ** 5 =", 10 ** 5)
 day_minutes = 60 * 24
 week_days = 7
 week_minutes = day_minutes * week_days
-print(week_minutes)
+print("minutes in a week:", week_minutes)
 
 
 # Four friends split a 90 lari bill. How much does each pay? Try it with /, then with // and %, and see what each one tells you.
