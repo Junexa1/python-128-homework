@@ -46,4 +46,15 @@ break - end of loop
 function - is collection of instructions that does specific order.
 module - collection of functions.
 
+4. 
+the third line picks the secret number;
+8th line reads what player types with input;
+break stops the game;
+
+5.
+i changed it on two places.
+
+
+
+
 
